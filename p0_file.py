@@ -1,0 +1,6 @@
+patList='./list/Patient.txt'
+idList='./list/idList.txt'
+doc_patList='./list/doc_patList.txt'
+presList='./list/presList.txt'
+resList='./list/resList.txt'
+abspresList='C:\Test\list\presList.txt'
